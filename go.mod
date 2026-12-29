@@ -5,7 +5,7 @@ go 1.27.5
 require (
 	github.com/VictoriaMetrics/metricsql v0.87.6
 	github.com/brunoga/deep v1.3.1
-	github.com/go-openapi/strfmt v0.28.1
+	github.com/go-openapi/strfmt v0.28.2
 	github.com/grafana/grafana-openapi-client-go v0.0.0-20261015192556-fcf0a80b71e9
 	github.com/labstack/echo/v5 v5.5.0
 	github.com/lithammer/fuzzysearch v1.1.10
@@ -14,7 +14,7 @@ require (
 	github.com/perses/plugins/prometheus v0.59.2
 	github.com/perses/spec v0.3.0
 	github.com/prometheus/client_golang v1.25.0
-	github.com/prometheus/common v0.74.0
+	github.com/prometheus/common v0.75.0
 	github.com/prometheus/prometheus v0.317.0
 	github.com/sirupsen/logrus v1.10.2
 	github.com/stretchr/testify v1.12.1
@@ -81,7 +81,7 @@ require (
 	github.com/go-openapi/validate v1.0.0 // indirect
 	github.com/go-viper/mapstructure/v2 v2.5.0 // indirect
 	github.com/gobwas/glob v0.2.3 // indirect
-	github.com/golang-jwt/jwt/v5 v5.3.1 // indirect
+	github.com/golang-jwt/jwt/v5 v5.4.0 // indirect
 	github.com/golang/groupcache v0.0.0-20241129210726-2c02b8208cf8 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/goreleaser/chglog v0.7.4 // indirect
